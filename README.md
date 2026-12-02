@@ -6,9 +6,9 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=shashidher-210&label=Profile%20views&color=0e75b6&style=flat" alt="shashidher-210" /> </p>
 
-- 🌱 I’m currently learning **React.Js, DSA**
+- 🌱 I’m currently learning **Agentic AI**
 
-- 📫 How to reach me **mylarapushashidher2@gmail.com**
+- 📫 How to reach me **shashidhermylarapu@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
@@ -22,8 +22,6 @@
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=shashidher-210&" alt="shashidher-210" /></p>
 
-## Projects
 
-<!-- personal-agent:projects:start -->
-- **Modern Responsive Personal Portfolio Website** — A modern, responsive personal portfolio website built with React, TypeScript, TanStack Start, and Tailwind CSS to showcase professional experience, skills, and projects. <!-- pa:modern-responsive-personal-portfolio-website -->
-<!-- personal-agent:projects:end -->
+
+
